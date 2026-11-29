@@ -1,0 +1,57 @@
+====================================================================
+  STOCK MARKET EDUCATE BY AI - GITHUB & CLOUD DEPLOYMENT GUIDE
+====================================================================
+
+This folder contains everything needed to upload your project to
+GitHub and publish a permanent public website link for free using
+Streamlit Community Cloud.
+
+FILES INCLUDED IN THIS FOLDER:
+- app.py                  (Main Streamlit app file)
+- requirements.txt        (Python packages needed for deployment)
+- README.md               (Project description for GitHub)
+- DEPLOYMENT_GUIDE.txt    (This step-by-step guide)
+- .gitignore              (Keeps temporary files out of GitHub)
+- .streamlit/config.toml  (Dark luxury theme settings)
+- .github/workflows/ci.yml (Automatic code check on GitHub)
+- source_code/            (All Python source code: main_app, assistant, catalog, theme)
+- tests/                  (Unit tests)
+
+--------------------------------------------------------------------
+OPTION A: UPLOAD VIA GITHUB WEBSITE (NO GIT COMMANDS NEEDED)
+--------------------------------------------------------------------
+1. Open https://github.com and sign in.
+2. Click "+" (top-right) -> "New repository".
+3. Name it: stock-market-educate-by-ai
+4. Choose "Public", then click "Create repository".
+5. Click "uploading an existing file".
+6. Open this folder (stock_market_educate_by_ai) and drag ALL files
+   and folders inside it (app.py, requirements.txt, README.md,
+   source_code, tests, .streamlit, .github) into the GitHub upload area.
+7. Click "Commit changes".
+
+--------------------------------------------------------------------
+OPTION B: PUSH USING GIT COMMANDS (TERMINAL)
+--------------------------------------------------------------------
+Run these commands inside this folder:
+
+  git init
+  git add .
+  git commit -m "Initial commit: STOCK MARKET EDUCATE BY AI"
+  git branch -M main
+  git remote add origin https://github.com/YOUR_USERNAME/stock-market-educate-by-ai.git
+  git push -u origin main
+
+--------------------------------------------------------------------
+PUBLISH A PERMANENT PUBLIC LINK (STREAMLIT COMMUNITY CLOUD)
+--------------------------------------------------------------------
+1. Open https://share.streamlit.io and sign in with your GitHub account.
+2. Click "Create app" -> "Yup, I have an app".
+3. Select:
+   - Repository: YOUR_USERNAME/stock-market-educate-by-ai
+   - Branch: main
+   - Main file path: app.py
+4. Click "Deploy!".
+5. After 1-2 minutes, copy your permanent link:
+   https://YOUR-APP-NAME.streamlit.app
+   You can share this link with your friends anytime!
