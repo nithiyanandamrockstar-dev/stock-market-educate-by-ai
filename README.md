@@ -16,7 +16,7 @@ An educational Streamlit web app for exploring **Indian (NSE / BSE)** and **Glob
 
 ```text
 stock_market_educate_by_ai/
-├── app.py                     # Main Streamlit application entry point
+├── app.py                     # Complete standalone Streamlit source code
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # Project documentation
 ├── DEPLOYMENT_GUIDE.txt       # Step-by-step GitHub & Streamlit Cloud guide
@@ -27,14 +27,8 @@ stock_market_educate_by_ai/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml             # GitHub Actions syntax & unit check
-├── source_code/
-│   ├── __init__.py
-│   ├── main_app.py            # Main Streamlit UI, ML pipeline & charts
-│   ├── assistant.py           # Guidance, FAQ, suggested questions & chatbot
-│   ├── stock_catalog.py       # India & global stock catalog + name search
-│   └── ui_theme.py            # Luxury theme, Bull emblem & KPI cards
 └── tests/
-    └── test_app.py            # Unit tests for assistant, catalog & theme
+    └── test_app.py            # Unit tests for app.py
 ```
 
 ## Run Locally
@@ -46,7 +40,7 @@ streamlit run app.py
 
 ## Deploy to GitHub & Streamlit Community Cloud
 
-1. Create a new repository on GitHub and push the contents of this folder.
+1. Create a new repository on GitHub and upload `app.py` and `requirements.txt` (plus `.streamlit/config.toml` if desired).
 2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
 3. Click **Create app**, choose your repository and branch (`main`), and set **Main file path** to `app.py`.
 4. Click **Deploy** to get your permanent public `https://...streamlit.app` link.
